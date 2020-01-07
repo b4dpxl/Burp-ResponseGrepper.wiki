@@ -1,6 +1,6 @@
 Welcome to the Burp-ResponseGrepper wiki!
 
-Set the Regular Expression in the tab, click "update" or run the request to apply it. Matching subgroups are highlighted in the match and also extracted. example, to extract the value between 2 DIV tags: 
+Set the Regular Expression in the tab, click "update", hit "enter", or run the request to apply it. Matching subgroups are highlighted in the match and also extracted. example, to extract the value between 2 DIV tags: 
 
 `<div class='test'>(.*?)</div>`
 
